@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://1n1p3w7jw5pc"]
+
+[ext_resource type="Texture2D" uid="uid://c3dyu3djy3gi0" path="res://Sprite-0001.png" id="1_68g23"]
+[ext_resource type="Script" uid="uid://yngyjtuegxgr" path="res://SnowPickup.gd" id="2_ohi3g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+
+[node name="SnowPickup" type="Area2D" unique_id=1165744520]
+script = ExtResource("2_ohi3g")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1359184462]
+texture = ExtResource("1_68g23")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1648338736]
+shape = SubResource("CircleShape2D_g4v7s")

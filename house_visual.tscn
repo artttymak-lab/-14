@@ -1,0 +1,656 @@
+[gd_scene format=3]
+
+[node name="HouseVisual" type="Node2D"]
+
+[node name="OuterBackdrop" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.09, 0.13, 0.21, 1)
+
+[node name="BackWall" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 48.0
+offset_right = 1104.0
+offset_bottom = 172.0
+color = Color(0.2, 0.29, 0.42, 1)
+
+[node name="WallUpperBevel" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 48.0
+offset_right = 1104.0
+offset_bottom = 58.0
+color = Color(0.29, 0.4, 0.56, 0.85)
+
+[node name="WallLowerShade" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 152.0
+offset_right = 1104.0
+offset_bottom = 172.0
+color = Color(0.14, 0.21, 0.31, 0.85)
+
+[node name="Baseboard" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 166.0
+offset_right = 1104.0
+offset_bottom = 180.0
+color = Color(0.16, 0.09, 0.05, 1)
+
+[node name="BaseboardHighlight" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 166.0
+offset_right = 1104.0
+offset_bottom = 169.0
+color = Color(0.28, 0.17, 0.1, 0.8)
+
+[node name="WoodFloor" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 180.0
+offset_right = 1104.0
+offset_bottom = 600.0
+color = Color(0.38, 0.22, 0.13, 1)
+
+[node name="WallShadowOnFloor" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 180.0
+offset_right = 1104.0
+offset_bottom = 208.0
+color = Color(0.12, 0.06, 0.03, 0.42)
+
+[node name="FloorPlankAlt1" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 234.0
+offset_right = 1104.0
+offset_bottom = 286.0
+color = Color(0.41, 0.24, 0.14, 0.45)
+
+[node name="FloorPlankAlt2" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 342.0
+offset_right = 1104.0
+offset_bottom = 394.0
+color = Color(0.35, 0.2, 0.12, 0.45)
+
+[node name="FloorPlankAlt3" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 450.0
+offset_right = 1104.0
+offset_bottom = 502.0
+color = Color(0.41, 0.24, 0.14, 0.45)
+
+[node name="FloorPlankAlt4" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 556.0
+offset_right = 1104.0
+offset_bottom = 600.0
+color = Color(0.34, 0.19, 0.11, 0.45)
+
+[node name="PlankLine1" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 232.0
+offset_right = 1104.0
+offset_bottom = 235.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine2" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 286.0
+offset_right = 1104.0
+offset_bottom = 289.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine3" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 340.0
+offset_right = 1104.0
+offset_bottom = 343.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine4" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 394.0
+offset_right = 1104.0
+offset_bottom = 397.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine5" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 448.0
+offset_right = 1104.0
+offset_bottom = 451.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine6" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 502.0
+offset_right = 1104.0
+offset_bottom = 505.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="PlankLine7" type="ColorRect" parent="."]
+offset_left = 48.0
+offset_top = 556.0
+offset_right = 1104.0
+offset_bottom = 559.0
+color = Color(0.2, 0.11, 0.06, 0.65)
+
+[node name="RugShadow" type="Polygon2D" parent="."]
+position = Vector2(582, 396)
+color = Color(0.1, 0.05, 0.03, 0.42)
+polygon = PackedVector2Array(-292, -124, 296, -124, 296, 132, -292, 132)
+
+[node name="RugOuter" type="ColorRect" parent="."]
+offset_left = 284.0
+offset_top = 264.0
+offset_right = 868.0
+offset_bottom = 520.0
+color = Color(0.64, 0.14, 0.2, 1)
+
+[node name="RugCrimsonStripe" type="ColorRect" parent="."]
+offset_left = 296.0
+offset_top = 276.0
+offset_right = 856.0
+offset_bottom = 508.0
+color = Color(0.49, 0.1, 0.15, 1)
+
+[node name="RugInner" type="ColorRect" parent="."]
+offset_left = 314.0
+offset_top = 294.0
+offset_right = 838.0
+offset_bottom = 490.0
+color = Color(0.36, 0.08, 0.13, 1)
+
+[node name="RugGoldOuterFrame" type="Line2D" parent="."]
+position = Vector2(576, 392)
+points = PackedVector2Array(-280, -118, 280, -118, 280, 118, -280, 118, -280, -118)
+width = 3.0
+default_color = Color(0.98, 0.82, 0.36, 0.95)
+
+[node name="RugGoldInnerFrame" type="Line2D" parent="."]
+position = Vector2(576, 392)
+points = PackedVector2Array(-258, -94, 258, -94, 258, 94, -258, 94, -258, -94)
+width = 1.5
+default_color = Color(0.96, 0.78, 0.32, 0.65)
+
+[node name="RugCenterDiamond" type="Polygon2D" parent="."]
+position = Vector2(576, 392)
+color = Color(0.96, 0.79, 0.34, 0.22)
+polygon = PackedVector2Array(0, -62, 98, 0, 0, 62, -98, 0)
+
+[node name="RugCenterCore" type="Polygon2D" parent="."]
+position = Vector2(576, 392)
+color = Color(0.76, 0.2, 0.26, 0.55)
+polygon = PackedVector2Array(0, -28, 44, 0, 0, 28, -44, 0)
+
+[node name="RugCenterOutline" type="Line2D" parent="."]
+position = Vector2(576, 392)
+points = PackedVector2Array(0, -62, 98, 0, 0, 62, -98, 0, 0, -62)
+width = 2.5
+default_color = Color(0.99, 0.86, 0.45, 0.85)
+
+[node name="LeftWindow" type="Node2D" parent="."]
+position = Vector2(296, 112)
+
+[node name="WindowLightBeam" type="Polygon2D" parent="LeftWindow"]
+color = Color(0.76, 0.89, 1, 0.13)
+polygon = PackedVector2Array(-54, 42, 54, 42, 98, 165, -98, 165)
+
+[node name="SkyGlass" type="ColorRect" parent="LeftWindow"]
+offset_left = -56.0
+offset_top = -42.0
+offset_right = 56.0
+offset_bottom = 42.0
+color = Color(0.56, 0.76, 0.96, 1)
+
+[node name="SkyUpperTone" type="ColorRect" parent="LeftWindow"]
+offset_left = -56.0
+offset_top = -42.0
+offset_right = 56.0
+offset_bottom = -8.0
+color = Color(0.42, 0.64, 0.89, 1)
+
+[node name="MoonDisc" type="Polygon2D" parent="LeftWindow"]
+position = Vector2(-28, -22)
+color = Color(1, 0.96, 0.78, 0.9)
+polygon = PackedVector2Array(0, -8, 6, -6, 8, 0, 6, 6, 0, 8, -6, 6, -8, 0, -6, -6)
+
+[node name="BackSnowHill" type="Polygon2D" parent="LeftWindow"]
+color = Color(0.76, 0.86, 0.98, 1)
+polygon = PackedVector2Array(-56, 8, -22, -6, 12, 4, 56, -8, 56, 42, -56, 42)
+
+[node name="FrontSnowDrift" type="Polygon2D" parent="LeftWindow"]
+color = Color(0.92, 0.96, 1, 1)
+polygon = PackedVector2Array(-56, 18, -14, 8, 24, 16, 56, 10, 56, 42, -56, 42)
+
+[node name="FrameOutline" type="Line2D" parent="LeftWindow"]
+points = PackedVector2Array(-56, -42, 56, -42, 56, 42, -56, 42, -56, -42)
+width = 5.0
+default_color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="Sill" type="ColorRect" parent="LeftWindow"]
+offset_left = -66.0
+offset_top = 40.0
+offset_right = 66.0
+offset_bottom = 51.0
+color = Color(0.35, 0.2, 0.11, 1)
+
+[node name="CrossBarV" type="ColorRect" parent="LeftWindow"]
+offset_left = -2.5
+offset_top = -42.0
+offset_right = 2.5
+offset_bottom = 40.0
+color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="CrossBarH" type="ColorRect" parent="LeftWindow"]
+offset_left = -56.0
+offset_top = -2.5
+offset_right = 56.0
+offset_bottom = 2.5
+color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="RightWindow" type="Node2D" parent="."]
+position = Vector2(856, 112)
+
+[node name="WindowLightBeam" type="Polygon2D" parent="RightWindow"]
+color = Color(0.76, 0.89, 1, 0.13)
+polygon = PackedVector2Array(-54, 42, 54, 42, 98, 165, -98, 165)
+
+[node name="SkyGlass" type="ColorRect" parent="RightWindow"]
+offset_left = -56.0
+offset_top = -42.0
+offset_right = 56.0
+offset_bottom = 42.0
+color = Color(0.56, 0.76, 0.96, 1)
+
+[node name="SkyUpperTone" type="ColorRect" parent="RightWindow"]
+offset_left = -56.0
+offset_top = -42.0
+offset_right = 56.0
+offset_bottom = -8.0
+color = Color(0.42, 0.64, 0.89, 1)
+
+[node name="BackSnowHill" type="Polygon2D" parent="RightWindow"]
+color = Color(0.76, 0.86, 0.98, 1)
+polygon = PackedVector2Array(-56, 10, -18, -4, 18, 6, 56, -6, 56, 42, -56, 42)
+
+[node name="FrontSnowDrift" type="Polygon2D" parent="RightWindow"]
+color = Color(0.92, 0.96, 1, 1)
+polygon = PackedVector2Array(-56, 20, -16, 10, 20, 18, 56, 12, 56, 42, -56, 42)
+
+[node name="FrameOutline" type="Line2D" parent="RightWindow"]
+points = PackedVector2Array(-56, -42, 56, -42, 56, 42, -56, 42, -56, -42)
+width = 5.0
+default_color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="Sill" type="ColorRect" parent="RightWindow"]
+offset_left = -66.0
+offset_top = 40.0
+offset_right = 66.0
+offset_bottom = 51.0
+color = Color(0.35, 0.2, 0.11, 1)
+
+[node name="CrossBarV" type="ColorRect" parent="RightWindow"]
+offset_left = -2.5
+offset_top = -42.0
+offset_right = 2.5
+offset_bottom = 40.0
+color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="CrossBarH" type="ColorRect" parent="RightWindow"]
+offset_left = -56.0
+offset_top = -2.5
+offset_right = 56.0
+offset_bottom = 2.5
+color = Color(0.22, 0.13, 0.07, 1)
+
+[node name="Fireplace" type="Node2D" parent="."]
+position = Vector2(576, 132)
+
+[node name="HearthWarmGlow" type="Polygon2D" parent="Fireplace"]
+color = Color(1, 0.56, 0.16, 0.18)
+polygon = PackedVector2Array(-68, 42, 68, 42, 148, 125, -148, 125)
+
+[node name="HearthStoneBase" type="ColorRect" parent="Fireplace"]
+offset_left = -98.0
+offset_top = 40.0
+offset_right = 98.0
+offset_bottom = 50.0
+color = Color(0.27, 0.29, 0.36, 1)
+
+[node name="BrickBody" type="ColorRect" parent="Fireplace"]
+offset_left = -84.0
+offset_top = -46.0
+offset_right = 84.0
+offset_bottom = 42.0
+color = Color(0.54, 0.22, 0.17, 1)
+
+[node name="BrickRow1" type="ColorRect" parent="Fireplace"]
+offset_left = -84.0
+offset_top = -30.0
+offset_right = 84.0
+offset_bottom = -28.0
+color = Color(0.34, 0.13, 0.1, 0.7)
+
+[node name="BrickRow2" type="ColorRect" parent="Fireplace"]
+offset_left = -84.0
+offset_top = -14.0
+offset_right = 84.0
+offset_bottom = -12.0
+color = Color(0.34, 0.13, 0.1, 0.7)
+
+[node name="MantelShelf" type="ColorRect" parent="Fireplace"]
+offset_left = -98.0
+offset_top = -56.0
+offset_right = 98.0
+offset_bottom = -43.0
+color = Color(0.36, 0.19, 0.11, 1)
+
+[node name="MantelTrim" type="ColorRect" parent="Fireplace"]
+offset_left = -98.0
+offset_top = -56.0
+offset_right = 98.0
+offset_bottom = -53.0
+color = Color(0.5, 0.28, 0.16, 0.85)
+
+[node name="Firebox" type="ColorRect" parent="Fireplace"]
+offset_left = -44.0
+offset_top = -16.0
+offset_right = 44.0
+offset_bottom = 42.0
+color = Color(0.1, 0.04, 0.04, 1)
+
+[node name="Logs" type="ColorRect" parent="Fireplace"]
+offset_left = -26.0
+offset_top = 28.0
+offset_right = 26.0
+offset_bottom = 39.0
+color = Color(0.33, 0.17, 0.08, 1)
+
+[node name="Embers" type="ColorRect" parent="Fireplace"]
+offset_left = -20.0
+offset_top = 24.0
+offset_right = 20.0
+offset_bottom = 29.0
+color = Color(1, 0.34, 0.08, 0.9)
+
+[node name="FlameOuter" type="Polygon2D" parent="Fireplace"]
+position = Vector2(0, 28)
+color = Color(1, 0.44, 0.1, 1)
+polygon = PackedVector2Array(0, -34, 19, -8, 14, 9, -14, 9, -19, -8)
+
+[node name="FlameMid" type="Polygon2D" parent="Fireplace"]
+position = Vector2(0, 28)
+color = Color(1, 0.68, 0.18, 1)
+polygon = PackedVector2Array(0, -25, 13, -6, 9, 8, -9, 8, -13, -6)
+
+[node name="FlameInner" type="Polygon2D" parent="Fireplace"]
+position = Vector2(0, 28)
+color = Color(1, 0.92, 0.42, 1)
+polygon = PackedVector2Array(0, -15, 7, -3, 5, 7, -5, 7, -7, -3)
+
+[node name="Stocking1" type="Polygon2D" parent="Fireplace"]
+position = Vector2(-62, -32)
+color = Color(0.86, 0.16, 0.24, 1)
+polygon = PackedVector2Array(-4, 0, 4, 0, 4, 15, 12, 15, 12, 23, -4, 23)
+
+[node name="Stocking1Cuff" type="ColorRect" parent="Fireplace"]
+offset_left = -67.0
+offset_top = -34.0
+offset_right = -57.0
+offset_bottom = -28.0
+color = Color(0.96, 0.97, 1, 1)
+
+[node name="Stocking2" type="Polygon2D" parent="Fireplace"]
+position = Vector2(54, -32)
+color = Color(0.18, 0.58, 0.34, 1)
+polygon = PackedVector2Array(-4, 0, 4, 0, 4, 15, 12, 15, 12, 23, -4, 23)
+
+[node name="Stocking2Cuff" type="ColorRect" parent="Fireplace"]
+offset_left = 49.0
+offset_top = -34.0
+offset_right = 59.0
+offset_bottom = -28.0
+color = Color(1, 0.84, 0.28, 1)
+
+[node name="RoomTree" type="Node2D" parent="."]
+position = Vector2(138, 218)
+
+[node name="TreeShadow" type="Polygon2D" parent="RoomTree"]
+position = Vector2(6, 44)
+color = Color(0.1, 0.05, 0.03, 0.44)
+polygon = PackedVector2Array(0, -12, 54, 0, 0, 14, -54, 0)
+
+[node name="Pot" type="Polygon2D" parent="RoomTree"]
+position = Vector2(0, 30)
+color = Color(0.62, 0.22, 0.15, 1)
+polygon = PackedVector2Array(-22, -10, 22, -10, 17, 14, -17, 14)
+
+[node name="PotRim" type="ColorRect" parent="RoomTree"]
+offset_left = -24.0
+offset_top = 18.0
+offset_right = 24.0
+offset_bottom = 25.0
+color = Color(0.76, 0.31, 0.2, 1)
+
+[node name="Tier1" type="Polygon2D" parent="RoomTree"]
+color = Color(0.09, 0.38, 0.22, 1)
+polygon = PackedVector2Array(0, -28, 48, 22, -48, 22)
+
+[node name="Tier2" type="Polygon2D" parent="RoomTree"]
+position = Vector2(0, -25)
+color = Color(0.12, 0.48, 0.28, 1)
+polygon = PackedVector2Array(0, -24, 37, 20, -37, 20)
+
+[node name="Tier3" type="Polygon2D" parent="RoomTree"]
+position = Vector2(0, -48)
+color = Color(0.16, 0.59, 0.35, 1)
+polygon = PackedVector2Array(0, -20, 26, 16, -26, 16)
+
+[node name="TinselLine1" type="Line2D" parent="RoomTree"]
+points = PackedVector2Array(-26, 4, 24, 12)
+width = 2.0
+default_color = Color(1, 0.84, 0.3, 0.85)
+
+[node name="TinselLine2" type="Line2D" parent="RoomTree"]
+points = PackedVector2Array(20, -18, -20, -10)
+width = 2.0
+default_color = Color(1, 0.84, 0.3, 0.85)
+
+[node name="Star" type="Polygon2D" parent="RoomTree"]
+position = Vector2(0, -72)
+color = Color(1, 0.88, 0.26, 1)
+polygon = PackedVector2Array(0, -11, 3, -4, 11, -3, 5, 3, 7, 11, 0, 6, -7, 11, -5, 3, -11, -3, -3, -4)
+
+[node name="BallRed" type="Polygon2D" parent="RoomTree"]
+position = Vector2(-18, 9)
+color = Color(0.98, 0.22, 0.28, 1)
+polygon = PackedVector2Array(0, -5, 5, 0, 0, 5, -5, 0)
+
+[node name="BallGold" type="Polygon2D" parent="RoomTree"]
+position = Vector2(16, 11)
+color = Color(1, 0.84, 0.25, 1)
+polygon = PackedVector2Array(0, -5, 5, 0, 0, 5, -5, 0)
+
+[node name="BallBlue" type="Polygon2D" parent="RoomTree"]
+position = Vector2(-12, -22)
+color = Color(0.32, 0.78, 1, 1)
+polygon = PackedVector2Array(0, -4, 4, 0, 0, 4, -4, 0)
+
+[node name="BallPink" type="Polygon2D" parent="RoomTree"]
+position = Vector2(12, -16)
+color = Color(1, 0.42, 0.68, 1)
+polygon = PackedVector2Array(0, -4, 4, 0, 0, 4, -4, 0)
+
+[node name="RoomGifts" type="Node2D" parent="."]
+position = Vector2(1012, 534)
+
+[node name="GiftsShadow" type="Polygon2D" parent="RoomGifts"]
+position = Vector2(5, 24)
+color = Color(0.1, 0.05, 0.03, 0.42)
+polygon = PackedVector2Array(-48, -6, 54, -6, 48, 11, -42, 11)
+
+[node name="GiftRed" type="ColorRect" parent="RoomGifts"]
+offset_left = -44.0
+offset_top = -18.0
+offset_right = 2.0
+offset_bottom = 24.0
+color = Color(0.84, 0.15, 0.24, 1)
+
+[node name="GiftRedLid" type="ColorRect" parent="RoomGifts"]
+offset_left = -46.0
+offset_top = -21.0
+offset_right = 4.0
+offset_bottom = -15.0
+color = Color(0.92, 0.2, 0.29, 1)
+
+[node name="RibbonRedV" type="ColorRect" parent="RoomGifts"]
+offset_left = -24.0
+offset_top = -21.0
+offset_right = -18.0
+offset_bottom = 24.0
+color = Color(1, 0.85, 0.3, 1)
+
+[node name="RibbonRedH" type="ColorRect" parent="RoomGifts"]
+offset_left = -46.0
+offset_top = 2.0
+offset_right = 4.0
+offset_bottom = 8.0
+color = Color(1, 0.85, 0.3, 1)
+
+[node name="BowRedL" type="Polygon2D" parent="RoomGifts"]
+position = Vector2(-21, -22)
+color = Color(1, 0.86, 0.32, 1)
+polygon = PackedVector2Array(0, 0, -10, -7, -12, 1)
+
+[node name="BowRedR" type="Polygon2D" parent="RoomGifts"]
+position = Vector2(-21, -22)
+color = Color(1, 0.86, 0.32, 1)
+polygon = PackedVector2Array(0, 0, 10, -7, 12, 1)
+
+[node name="GiftBlue" type="ColorRect" parent="RoomGifts"]
+offset_left = 10.0
+offset_top = -8.0
+offset_right = 46.0
+offset_bottom = 24.0
+color = Color(0.22, 0.52, 0.88, 1)
+
+[node name="GiftBlueLid" type="ColorRect" parent="RoomGifts"]
+offset_left = 8.0
+offset_top = -11.0
+offset_right = 48.0
+offset_bottom = -6.0
+color = Color(0.3, 0.62, 0.96, 1)
+
+[node name="RibbonBlueV" type="ColorRect" parent="RoomGifts"]
+offset_left = 25.0
+offset_top = -11.0
+offset_right = 31.0
+offset_bottom = 24.0
+color = Color(0.96, 0.98, 1, 1)
+
+[node name="GarlandWire" type="Line2D" parent="."]
+points = PackedVector2Array(56, 66, 196, 86, 412, 68, 576, 80, 740, 68, 956, 86, 1096, 66)
+width = 2.5
+default_color = Color(0.13, 0.17, 0.25, 0.9)
+
+[node name="B1" type="ColorRect" parent="."]
+offset_left = 123.0
+offset_top = 73.0
+offset_right = 133.0
+offset_bottom = 83.0
+color = Color(1, 0.28, 0.3, 1)
+
+[node name="B2" type="ColorRect" parent="."]
+offset_left = 191.0
+offset_top = 81.0
+offset_right = 201.0
+offset_bottom = 91.0
+color = Color(1, 0.85, 0.25, 1)
+
+[node name="B3" type="ColorRect" parent="."]
+offset_left = 407.0
+offset_top = 63.0
+offset_right = 417.0
+offset_bottom = 73.0
+color = Color(0.26, 0.92, 0.56, 1)
+
+[node name="B4" type="ColorRect" parent="."]
+offset_left = 735.0
+offset_top = 63.0
+offset_right = 745.0
+offset_bottom = 73.0
+color = Color(1, 0.28, 0.3, 1)
+
+[node name="B5" type="ColorRect" parent="."]
+offset_left = 951.0
+offset_top = 81.0
+offset_right = 961.0
+offset_bottom = 91.0
+color = Color(0.32, 0.78, 1, 1)
+
+[node name="B6" type="ColorRect" parent="."]
+offset_left = 1019.0
+offset_top = 73.0
+offset_right = 1029.0
+offset_bottom = 83.0
+color = Color(1, 0.85, 0.25, 1)
+
+[node name="TopWall" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 48.0
+color = Color(0.17, 0.24, 0.35, 1)
+
+[node name="TopWallTrim" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 44.0
+offset_right = 1152.0
+offset_bottom = 48.0
+color = Color(0.28, 0.38, 0.54, 0.8)
+
+[node name="LeftWall" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 48.0
+offset_bottom = 648.0
+color = Color(0.17, 0.24, 0.35, 1)
+
+[node name="LeftWallTrim" type="ColorRect" parent="."]
+offset_left = 44.0
+offset_top = 0.0
+offset_right = 48.0
+offset_bottom = 648.0
+color = Color(0.28, 0.38, 0.54, 0.8)
+
+[node name="RightWall" type="ColorRect" parent="."]
+offset_left = 1104.0
+offset_top = 0.0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.17, 0.24, 0.35, 1)
+
+[node name="RightWallTrim" type="ColorRect" parent="."]
+offset_left = 1104.0
+offset_top = 0.0
+offset_right = 1108.0
+offset_bottom = 648.0
+color = Color(0.28, 0.38, 0.54, 0.8)
+
+[node name="BottomWall" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 600.0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.17, 0.24, 0.35, 1)
+
+[node name="BottomWallTrim" type="ColorRect" parent="."]
+offset_left = 0.0
+offset_top = 600.0
+offset_right = 1152.0
+offset_bottom = 604.0
+color = Color(0.28, 0.38, 0.54, 0.8)
+
+[node name="RoomOuterBorder" type="Line2D" parent="."]
+points = PackedVector2Array(48, 48, 1104, 48, 1104, 600, 48, 600, 48, 48)
+width = 3.0
+default_color = Color(0.1, 0.14, 0.22, 0.95)

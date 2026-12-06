@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bjo8bt5ecujjj"]
+
+[ext_resource type="Script" uid="uid://btwbefroh0jhp" path="res://character_body_2d.gd" id="1_37kl0"]
+
+[node name="Node2D" type="Node2D" unique_id=619627498]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=886614878]
+script = ExtResource("1_37kl0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1085657324]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=91404862]

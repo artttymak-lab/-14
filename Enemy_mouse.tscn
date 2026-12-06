@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dka8c8mhfauv1"]
+
+[ext_resource type="Script" uid="uid://omilgn4xw3h2" path="res://enemy_mouse.gd" id="1_prtpb"]
+[ext_resource type="SpriteFrames" uid="uid://bmmtmbedsg1nk" path="res://test.tres" id="2_idjun"]
+[ext_resource type="Texture2D" uid="uid://bfaqfmgja2p3l" path="res://punch.png" id="3_hmwad"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bb3x6"]
+atlas = ExtResource("3_hmwad")
+region = Rect2(0, 0, 85, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15miu"]
+atlas = ExtResource("3_hmwad")
+region = Rect2(85, 0, 85, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5uygi"]
+atlas = ExtResource("3_hmwad")
+region = Rect2(170, 0, 85, 85)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u375f"]
+atlas = ExtResource("3_hmwad")
+region = Rect2(255, 0, 85, 85)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bb3x6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15miu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5uygi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u375f")
+}],
+"loop": 0,
+"name": &"punch",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_idjun"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=991012658]
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_prtpb")
+attack_cooldown = 1.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=813861647]
+sprite_frames = ExtResource("2_idjun")
+animation = &"down"
+frame = 1
+frame_progress = 0.959488
+
+[node name="PunchEffect" type="AnimatedSprite2D" parent="." unique_id=622637414]
+position = Vector2(-43.333332, 33.33333)
+scale = Vector2(1.6764704, 1.7156862)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"punch"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1166741692]
+shape = SubResource("RectangleShape2D_idjun")

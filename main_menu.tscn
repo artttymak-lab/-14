@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://bkm6cqcetsu17"]
+
+[ext_resource type="Script" uid="uid://ddxmh3ki3esip" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://ph2virdgv6y4" path="res://510944fb23f6c688.png" id="2_7vrkn"]
+[ext_resource type="PackedScene" uid="uid://bwrkanyxr5lkr" path="res://settings_menu.tscn" id="4_jix8l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.6, 0.6, 0.6, 0.25882354)
+border_color = Color(0.8254585, 0.79350066, 0.77806944, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="Control" type="Control" unique_id=967857477]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06t4h")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=860336564]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_7vrkn")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=159460406]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="CenterContainer" type="CenterContainer" parent="MarginContainer" unique_id=1153299151]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+accessibility_region = true
+use_top_left = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/CenterContainer" unique_id=77844701]
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Label" type="Label" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=1012848290]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=348520049]
+layout_mode = 2
+size_flags_vertical = 7
+theme_override_font_sizes/font_size = 45
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+text = "Play
+"
+
+[node name="SettingsButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=1912246767]
+layout_mode = 2
+size_flags_vertical = 7
+text = "Setting"
+
+[node name="LangButton" type="Button" parent="MarginContainer/CenterContainer/VBoxContainer" unique_id=1330186467]
+layout_mode = 2
+
+[node name="SettingsMenu" parent="." unique_id=805408528 instance=ExtResource("4_jix8l")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 456.0
+offset_top = 417.0
+offset_right = 696.0
+offset_bottom = 417.0
+
+[connection signal="pressed" from="MarginContainer/CenterContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

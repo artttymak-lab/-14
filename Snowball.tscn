@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cgdh4xymh3g1d"]
+
+[ext_resource type="Texture2D" uid="uid://cgy2uo6g667aj" path="res://Snowballs.png" id="1_2i3aj"]
+[ext_resource type="Script" uid="uid://brs88gw8ei6eq" path="res://snowball.gd" id="1_lb8li"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lb8li"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e34s0"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mr53e"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7eedu"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h01cs"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wr1iv"]
+atlas = ExtResource("1_2i3aj")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lb8li")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e34s0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mr53e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7eedu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h01cs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wr1iv")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
+
+[node name="Snowball" type="Area2D" unique_id=703154817]
+collision_layer = 8
+script = ExtResource("1_lb8li")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1072834185]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=733893823]
+sprite_frames = SubResource("SpriteFrames_g4v7s")

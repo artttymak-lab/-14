@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c7pkndo7awial"]
+
+[ext_resource type="Script" uid="uid://dwpoprfmiq0vt" path="res://key_chest.gd" id="1_eur27"]
+[ext_resource type="Texture2D" uid="uid://bnvbakt3svyvd" path="res://Sprite-0003.png" id="2_16hm6"]
+[ext_resource type="Texture2D" uid="uid://dbmpwlth28vh0" path="res://Sprite-0004.png" id="3_58b8i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_16hm6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lok45"]
+size = Vector2(49, 49)
+
+[node name="KeyChest" type="Area2D" unique_id=844399055]
+script = ExtResource("1_eur27")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1644762029]
+sprite_frames = SubResource("SpriteFrames_16hm6")
+
+[node name="closed_texture" type="Sprite2D" parent="AnimatedSprite2D" unique_id=1579306456]
+texture = ExtResource("2_16hm6")
+
+[node name="open_texture" type="Sprite2D" parent="AnimatedSprite2D" unique_id=874096883]
+texture = ExtResource("3_58b8i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=67793355]
+position = Vector2(0.5, 2.5)
+shape = SubResource("RectangleShape2D_lok45")
+
+[node name="Label" type="Label" parent="." unique_id=1241123927]
+offset_left = -19.0
+offset_top = -46.0
+offset_right = 21.0
+offset_bottom = -23.0

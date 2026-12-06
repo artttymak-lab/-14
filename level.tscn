@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://b3rofuvtj7v1k"]
+
+[ext_resource type="Script" uid="uid://cfsjat2yui1yd" path="res://LevelMap.gd" id="1_u52ul"]
+[ext_resource type="Script" uid="uid://btwbefroh0jhp" path="res://character_body_2d.gd" id="2_oi3di"]
+[ext_resource type="SpriteFrames" uid="uid://cevwdajqe4hqf" path="res://character_sprite_frames.tres" id="3_f2txt"]
+[ext_resource type="Script" uid="uid://botnnn2irco4f" path="res://FreezeHpHud.gd" id="4_0b4ue"]
+[ext_resource type="SpriteFrames" uid="uid://djg3xxn1mh5rb" path="res://heart_frames.tres" id="5_f2txt"]
+[ext_resource type="Script" uid="uid://cff5g4x37hrft" path="res://room_controller.gd" id="6_1ainy"]
+[ext_resource type="Script" uid="uid://db84t3v80vruq" path="res://BossEncounter.gd" id="7_km5ld"]
+[ext_resource type="Script" uid="uid://8nv0p3qk6ite" path="res://TouchControls.gd" id="8_i2t4f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epypp"]
+size = Vector2(39, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+
+[node name="Level" type="Node2D" unique_id=1118323790]
+script = ExtResource("1_u52ul")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1024012770]
+
+[node name="Rooms" type="Node2D" parent="." unique_id=660276508]
+
+[node name="Room_0_0" type="Node2D" parent="Rooms" unique_id=905779299]
+
+[node name="ColorRect" type="ColorRect" parent="Rooms/Room_0_0" unique_id=426450778]
+visible = false
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.25490198, 0, 0.56078434, 1)
+
+[node name="Room_-1_0" type="Node2D" parent="Rooms" unique_id=1402216270]
+
+[node name="ColorRect" type="ColorRect" parent="Rooms/Room_-1_0" unique_id=1272895161]
+visible = false
+offset_left = -1152.0
+offset_bottom = 648.0
+color = Color(0.7294118, 0.22352941, 0.047058824, 1)
+
+[node name="Room_0_-1" type="Node2D" parent="Rooms" unique_id=669727748]
+
+[node name="ColorRect" type="ColorRect" parent="Rooms/Room_0_-1" unique_id=1197467255]
+visible = false
+offset_top = -648.0
+offset_right = 1152.0
+color = Color(0.1142341, 0.24092239, 0.26746783, 1)
+
+[node name="Room_0_1" type="Node2D" parent="Rooms" unique_id=1967751422]
+position = Vector2(0, 2)
+
+[node name="ColorRect" type="ColorRect" parent="Rooms/Room_0_1" unique_id=568027922]
+visible = false
+offset_top = 648.0
+offset_right = 1152.0
+offset_bottom = 1296.0
+color = Color(0.36940598, 0.1056973, 0.08001036, 1)
+
+[node name="Room_1_0" type="Node2D" parent="Rooms" unique_id=281030771]
+position = Vector2(0, 2)
+
+[node name="ColorRect" type="ColorRect" parent="Rooms/Room_1_0" unique_id=1312507289]
+visible = false
+offset_left = 1154.0
+offset_top = -2.0
+offset_right = 2306.0
+offset_bottom = 646.0
+color = Color(0.24087688, 0.20822239, 0.05774439, 1)
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1569231640]
+scale = Vector2(0.35, 0.35)
+script = ExtResource("2_oi3di")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=424374633]
+position = Vector2(0, -1)
+sprite_frames = ExtResource("3_f2txt")
+animation = &"hurt"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=554358460]
+position = Vector2(1.5, -1)
+shape = SubResource("RectangleShape2D_epypp")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1720463715]
+
+[node name="HpHud" type="Control" parent="CanvasLayer" unique_id=1188518244]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_0b4ue")
+sprite_frames = ExtResource("5_f2txt")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer/HpHud" unique_id=100288318]
+visible = false
+sprite_frames = ExtResource("5_f2txt")
+animation = &"idle"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1395073673]
+position = Vector2(0, -0.35)
+scale = Vector2(0.35, 0.35)
+script = ExtResource("6_1ainy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=641615587]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="BossEncounter" type="Node2D" parent="." unique_id=801474774]
+script = ExtResource("7_km5ld")
+
+[node name="TouchControls" type="CanvasLayer" parent="." unique_id=2089125723]
+script = ExtResource("8_i2t4f")
